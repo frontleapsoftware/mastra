@@ -21,6 +21,8 @@
     "*/public/**",
     "**/node_modules/**",
     "**/generated/**",
+    "**/*.generated.ts",
+    "**/__snapshots__/**",
     "**/public/**",
     "**/public/**/**",
     "**/__recordings__/**",
